@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14110e">
+<meta name="description" content="Wonder Food’s Béchar — كريب، بان كيك، حلويات ومشروبات في بشار.">
+<title>Wonder Food’s Béchar | الموقع الرسمي</title>
+<style>
+:root{--bg:#12110f;--panel:#1e1b17;--gold:#ffb51b;--cream:#fbf5eb;--ink:#241d15;--muted:#bfb5a8;--line:#3d352b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:#fffaf2;font-family:Tahoma,Arial,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.wrap{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;z-index:9;background:#12110ff2;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff19}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-size:20px;font-weight:900;line-height:1.1}.logo span{color:var(--gold);display:block;font-size:11px;letter-spacing:4px;margin-top:6px}.links{display:flex;gap:24px;color:#e5dbce;font-size:14px}.links a:hover{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:999px;background:var(--gold);color:#1b1408;font-weight:bold;border:1px solid var(--gold);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.alt{background:transparent;color:white}.hamb{display:none;background:transparent;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:10px}
+.hero{min-height:560px;display:flex;align-items:center;position:relative;background:#21170e;isolation:isolate}.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#100d0be8,#100d0b88 60%,#100d0b30),url('images/store-front.jpg') center/cover}.hero .content{max-width:700px;padding:75px 0}.tag{color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:1.5px}.hero h1{font-size:clamp(37px,6vw,68px);line-height:1.2;margin:14px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{font-size:18px;color:#f1e8dd;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.pills{display:flex;gap:18px;flex-wrap:wrap;color:#e0d5c7;font-size:13px;margin-top:30px}.pills span:before{content:"✦";color:var(--gold);margin-left:7px}
+section{padding:72px 0}.light{background:var(--cream);color:var(--ink)}.heading{margin-bottom:28px}.eyebrow{font-size:12px;color:#bd7d00;font-weight:900;letter-spacing:2px}.heading h2{font-size:clamp(28px,4vw,42px);line-height:1.3;margin:6px 0}.heading p{color:#776b5e;margin:0}.about{display:grid;grid-template-columns:1fr 1.1fr;gap:42px;align-items:center}.about-photo{min-height:360px;border-radius:20px;background:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:12px 12px 0 #f4b21c}.about p{color:#5d5145}.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.perk{border-top:1px solid #ddceba;padding-top:13px;font-weight:bold;font-size:13px}.perk b{display:block;font-size:25px;color:#bd7d00}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}.card:hover{border-color:var(--gold);transform:translateY(-4px)}.card img{width:100%;height:165px;object-fit:cover}.card div{padding:14px}.card h3{margin:0 0 4px}.card p{font-size:13px;color:var(--muted);margin:0}.note{margin-top:18px;color:#d8cbb9;font-size:13px;border:1px dashed #64533d;border-radius:12px;padding:12px 16px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery-card{background:white;border-radius:15px;overflow:hidden;color:#241d15;border:1px solid #e7d9c6}.gallery-card .photo{height:180px;display:grid;place-items:center;background:linear-gradient(135deg,#302319,#7c4a18);color:#ffcb55;font-size:44px}.gallery-card .photo-img{display:block;width:100%;height:220px;object-fit:cover}.gallery-card{display:flex;flex-direction:column}.gallery-card>div:last-child{flex:1}.gallery-card div:last-child{padding:15px}.gallery-card p{font-size:13px;color:#6c5e4e;margin:4px 0 10px}.gallery-card a{font-size:13px;font-weight:bold;color:#9a6300;text-decoration:underline}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}.info,.form{padding:24px;border-radius:18px;background:#fffaf2;border:1px solid #e8dac8;color:#241d15}.row{display:flex;gap:13px;padding:14px 0;border-bottom:1px solid #eee1d3}.row:last-child{border:0}.ico{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:12px;background:#fff0cb;color:#9a6300;font-size:20px}.row small{display:block;color:#6d6257}.form label{display:block;font-weight:bold;font-size:13px;margin:12px 0 5px}.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #d8c9b7;border-radius:9px;font:inherit;background:#fff;color:#241d15}.form textarea{min-height:90px}.form button{width:100%;margin-top:15px}.fine{font-size:12px;color:#827568}
+.map{border:0;width:100%;height:330px;border-radius:16px;background:#ddd}.map-wrap{margin-top:24px}
+footer{padding:28px 0;background:#090908;border-top:1px solid var(--line);color:#c6b9a8}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#918577}.wa{position:fixed;left:16px;bottom:16px;background:#20c565;color:#fff;padding:12px 18px;border-radius:999px;z-index:8;font-weight:bold;box-shadow:0 8px 25px #0007}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;right:4%;left:4%;background:#1e1b17;border:1px solid var(--line);padding:15px;border-radius:14px;flex-direction:column;gap:8px}.links.open{display:flex}.hamb{display:block}.nav>.btn{display:none}.about,.contact{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr}.about-photo{min-height:280px}section{padding:55px 0}}
+@media(max-width:480px){.hero{min-height:540px}.hero .content{padding:50px 0}.hero p{font-size:16px}.cards{gap:10px}.card img{height:125px}.card div{padding:11px}.card h3{font-size:16px}.perks{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery-card .photo{height:150px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="#home" class="logo">♨ Wonder Food’s <span>BÉCHAR · بشار</span></a>
+<nav class="links" id="links"><a href="#home">الرئيسية</a><a href="#menu">القائمة</a><a href="#about">من نحن</a><a href="#photos">صور Google Maps</a><a href="#contact">اتصل بنا</a></nav>
+<a class="btn" href="#contact">اطلب / استفسر</a><button class="hamb" id="hamb" aria-expanded="false" aria-label="فتح القائمة">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="content">
+<div class="tag">كريب • بان كيك • حلويات • مشروبات</div>
+<h1>حلاوة اللحظة تبدأ<br><em>من Wonder Food’s</em></h1>
+<p>وجهتكم في بشار للاستمتاع بالكريب والبان كيك والحلويات والمشروبات في أجواء دافئة تجمع الأصدقاء والعائلة.</p>
+<div class="actions"><a class="btn" href="#menu">اكتشف القائمة ↓</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Wonder+Food%27s+Bechar+Algeria" target="_blank" rel="noopener">📍 موقعنا على Google Maps</a></div>
+<div class="pills"><span>أصناف متنوعة</span><span>وقت جميل مع الأصدقاء</span><span>في قلب بشار</span></div>
+</div></div></section>
+<section class="light" id="about"><div class="wrap about">
+<div class="about-photo" role="img" aria-label="صورة توضيحية لأجواء مقهى"></div>
+<div><div class="eyebrow">من نحن</div><div class="heading"><h2>نكهات تستحق المشاركة</h2></div>
+<p>Wonder Food’s Béchar مقهى وحلويات في بشار، يشتهر وفق المعلومات المنشورة بالكريب والبان كيك والحلويات والمشروبات الساخنة والباردة. صُممت هذه الصفحة لتسهيل اكتشاف المكان والتواصل معه.</p>
+<div class="perks"><div class="perk"><b>♡</b>أوقات مميزة</div><div class="perk"><b>☕</b>مشروبات متنوعة</div><div class="perk"><b>✦</b>حلويات شهية</div></div>
+</div></div></section>
+<section id="menu"><div class="wrap"><div class="heading"><div class="eyebrow">اكتشف ما تشتهيه</div><h2>أقسام القائمة</h2><p class="sub">أقسام عامة فقط؛ لم نضع أسماء أو أسعاراً غير مؤكدة.</p></div>
+<div class="cards">
+<article class="card"><img loading="lazy" src="images/crepe-box.jpg" alt="كريب بالشوكولاتة"><div><h3>الكريب</h3><p>خيارات حلوة أو مالحة — اسأل عن المتوفر.</p></div></article>
+<article class="card"><img loading="lazy" src="images/crepes-dessert.jpg" alt="بان كيك"><div><h3>البان كيك</h3><p>اختيارات لعشاق الحلويات.</p></div></article>
+<article class="card"><img loading="lazy" src="images/chocolate-bars.jpg" alt="كعكة"><div><h3>الحلويات</h3><p>اسأل عن الكيك والحلويات المتوفرة.</p></div></article>
+<article class="card"><img loading="lazy" src="images/fresh-fruit.jpg" alt="مشروبات"><div><h3>المشروبات</h3><p>مشروبات ساخنة وباردة.</p></div></article>
+</div><div class="note">تنبيه: صور الأطعمة أعلاه توضيحية وليست مؤكدة أنها صور منتجات المطعم. افتح معرض Google Maps أدناه لمشاهدة صور المكان المنشورة هناك.</div>
+</div></section>
+<section class="light" id="photos"><div class="wrap"><div class="heading"><div class="eyebrow">صور المكان</div><h2>Wonder Food’s على Google Maps</h2><p>صور حقيقية من Wonder Food’s Bechar — حلوياتنا، واجهة المحل، وفضاء الاستقبال.</p></div>
+<div class="gallery">
+<div class="gallery-card"><img class="photo-img" src="images/store-front.jpg" alt="واجهة Wonder Food’s في بشار" loading="lazy"><div><strong>واجهة المحل</strong><p>Wonder Food’s · Crêperie Artisanale</p><a href="https://maps.app.goo.gl/5eNpunwFxZkzE1Vp8" target="_blank" rel="noopener">عرض المكان على Google Maps ↗</a></div></div>
+<div class="gallery-card"><img class="photo-img" src="images/chocolate-bars.jpg" alt="قطع حلوى مغطاة بالشوكولاتة" loading="lazy"><div><strong>حلويات بالشوكولاتة</strong><p>من صور المنتجات التي أرسلتها.</p></div></div>
+<div class="gallery-card"><img class="photo-img" src="images/crepes-dessert.jpg" alt="حلويات مزينة بالكريمة والشوكولاتة" loading="lazy"><div><strong>حلويات مميزة</strong><p>صور حقيقية من مطعمك.</p></div></div>
+<div class="gallery-card"><img class="photo-img" src="images/crepe-box.jpg" alt="كريب في علبة التقديم" loading="lazy"><div><strong>كريب للتقديم</strong><p>تقديم جاهز للاستمتاع أو المشاركة.</p></div></div>
+<div class="gallery-card"><img class="photo-img" src="images/display-counter.jpg" alt="واجهة عرض الحلويات داخل المحل" loading="lazy"><div><strong>واجهة العرض</strong><p>لمحة من داخل المحل.</p></div></div>
+<div class="gallery-card"><img class="photo-img" src="images/shop-seating.jpg" alt="مكان الجلوس داخل المحل" loading="lazy"><div><strong>المحل ومكان الجلوس</strong><p>زورونا في بشار.</p></div></div>
+</div>
+<div class="map-wrap"><iframe class="map" loading="lazy" title="خريطة Wonder Food’s Béchar" src="https://maps.google.com/maps?q=Wonder%20Food%27s%20Bechar%20Algeria&t=&z=15&ie=UTF8&iwloc=&output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></section>
+<section class="light" id="contact"><div class="wrap"><div class="heading"><div class="eyebrow">تواصل معنا</div><h2>نحن في انتظارك</h2><p>تحقق من المعلومات مباشرة مع المحل قبل النشر الرسمي.</p></div>
+<div class="contact">
+<div class="info">
+<div class="row"><div class="ico">⌖</div><div><strong>العنوان</strong><small>JQ6H+8Q7، Rue du 5 Juillet، Béchar، Algeria</small><a class="fine" href="https://www.google.com/maps/search/?api=1&query=Wonder+Food%27s+Bechar+Algeria" target="_blank" rel="noopener">افتح الخريطة ↗</a></div></div>
+<div class="row"><div class="ico">☎</div><div><strong>الهاتف</strong><small dir="ltr">+213 654 03 11 39</small><a class="fine" href="tel:+213654031139">اتصال مباشر ↗</a></div></div>
+<div class="row"><div class="ico">◷</div><div><strong>ساعات العمل المنشورة</strong><small>الأحد–الخميس والسبت: 13:00–01:00</small><small>الجمعة: 16:00–01:00</small><small>قد تتغير المواعيد؛ يُنصح بالاتصال للتأكيد.</small></div></div>
+</div>
+<form class="form" id="orderForm"><h3 style="margin-top:0">استفسار أو طلب عبر واتساب</h3><p class="fine">سيتم فتح واتساب برسالة جاهزة، ولا تُحفظ البيانات في هذه الصفحة.</p>
+<label for="name">اسمك</label><input id="name" required placeholder="اكتب اسمك">
+<label for="kind">نوع الاستفسار</label><select id="kind"><option>القائمة والأسعار</option><option>طلب كريب</option><option>طلب بان كيك</option><option>الحلويات</option><option>المشروبات</option><option>ساعات العمل والموقع</option></select>
+<label for="msg">تفاصيل إضافية</label><textarea id="msg" placeholder="اكتب سؤالك أو تفاصيل طلبك"></textarea>
+<button class="btn" type="submit">متابعة إلى واتساب ↗</button><p class="fine" id="status" aria-live="polite"></p></form>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div class="logo">♨ Wonder Food’s <span>BÉCHAR</span></div><small>كريب • بان كيك • حلويات • مشروبات</small><small>© <span id="year"></span> Wonder Food’s Béchar</small></div></footer>
+<a class="wa" href="https://wa.me/213654031139" target="_blank" rel="noopener">واتساب ↗</a>
+<script>
+const hamb=document.getElementById('hamb'),links=document.getElementById('links');hamb.addEventListener('click',()=>{let open=links.classList.toggle('open');hamb.setAttribute('aria-expanded',String(open))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();let n=document.getElementById('name').value.trim(),k=document.getElementById('kind').value,m=document.getElementById('msg').value.trim();let text=`السلام عليكم، أنا ${n}. أريد الاستفسار عن: ${k}.${m?' التفاصيل: '+m:''}`;window.open('https://wa.me/213654031139?text='+encodeURIComponent(text),'_blank','noopener');document.getElementById('status').textContent='إذا لم تفتح نافذة واتساب، استخدم زر واتساب أسفل الصفحة.'});
+</script>
+</body></html>
