@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم الأصيل | المأكولات التقليدية</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #fffaf2;
+      color: #382719;
+      line-height: 1.8;
+    }
+    header {
+      background: #382719;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    header h2 { color: #e6b65c; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    nav a:hover { color: #e6b65c; }
+    .hero {
+      min-height: 480px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: white;
+      padding: 40px 20px;
+      background:
+        linear-gradient(#21170dcc, #21170dcc),
+        url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600")
+        center/cover;
+    }
+    .hero h1 { font-size: clamp(32px, 6vw, 55px); color: #f1c66e; }
+    .hero p { font-size: 20px; margin: 15px 0 25px; }
+    .btn {
+      display: inline-block;
+      background: #d9a441;
+      color: #2d2014;
+      padding: 12px 25px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+    section { padding: 65px 7%; text-align: center; }
+    .section-title { font-size: 32px; margin-bottom: 30px; color: #795027; }
+    .about { max-width: 750px; margin: auto; }
+    .menu-grid, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+    .dish {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px #00000012;
+      text-align: right;
+    }
+    .dish img, .gallery img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+    .dish div { padding: 18px; }
+    .dish h3 { color: #795027; }
+    .price { color: #a46d20; font-weight: bold; }
+    .gallery img { border-radius: 10px; }
+    .contact { background: #f0e5d3; }
+    footer {
+      background: #382719;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: #20b85a;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      z-index: 5;
+    }
+    @media(max-width:600px) {
+      header { justify-content: center; text-align: center; }
+      nav a { margin: 5px; display: inline-block; }
+      .hero { min-height: 390px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>🍲 مطعم الأصيل</h2>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#about">من نحن</a>
+    <a href="#menu">القائمة</a>
+    <a href="#gallery">صورنا</a>
+    <a href="#contact">اتصل بنا</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div>
+    <h1>مرحبا بكم في مطعم الأصيل</h1>
+    <p>نكهة تقليدية أصيلة... ومذاق لا يُنسى</p>
+    <a class="btn" href="#menu">اكتشف قائمة الطعام</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2 class="section-title">من نحن؟</h2>
+  <div class="about">
+    <p>
+      مطعم الأصيل يأخذكم في رحلة إلى عالم المأكولات الجزائرية
+      التقليدية، حيث نجمع بين جودة المكونات، الوصفات الأصيلة،
+      وحسن الاستقبال لنقدم لكم تجربة مميزة.
+    </p>
+  </div>
+</section>
+
+<section id="menu">
+  <h2 class="section-title">قائمة الطعام</h2>
+  <div class="menu-grid">
+
+    <article class="dish">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700" alt="طبق كسكس">
+      <div>
+        <h3>الكسكس الجزائري</h3>
+        <p>كسكس تقليدي بالخضار والمرق.</p>
+        <p class="price">السعر: 800 دج</p>
+      </div>
+    </article>
+
+    <article class="dish">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="طبق تقليدي">
+      <div>
+        <h3>الشخشوخة</h3>
+        <p>شخشوخة تقليدية بنكهة أصيلة.</p>
+        <p class="price">السعر: 900 دج</p>
+      </div>
+    </article>
+
+    <article class="dish">
+      <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=700" alt="طاجين">
+      <div>
+        <h3>طاجين الزيتون</h3>
+        <p>طاجين بالدجاج والزيتون.</p>
+        <p class="price">السعر: 1000 دج</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">معرض الصور</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="أطباق المطعم">
+    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700" alt="طعام طازج">
+    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=700" alt="وجبة تقليدية">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">تواصل معنا</h2>
+  <p>للطلب والاستفسار، تواصل معنا عبر واتساب.</p>
+  <br>
+  <a class="btn" id="order" href="#">اطلب عبر واتساب</a>
+  <p style="margin-top:20px">العنوان: أضف عنوان مطعمك هنا</p>
+  <p>أوقات العمل: يومياً من 11:00 إلى 23:00</p>
+</section>
+
+<footer>
+  <p>© 2026 مطعم الأصيل - جميع الحقوق محفوظة</p>
+</footer>
+
+<a class="whatsapp" id="whatsapp" href="#">واتساب</a>
+
+<script>
+  // غيّر الرقم إلى رقم المطعم مع رمز الدولة، دون + أو مسافات
+  const phone = "213XXXXXXXXX";
+  const message = encodeURIComponent("السلام عليكم، أريد طلب وجبة من مطعم الأصيل.");
+
+  document.getElementById("order").href =
+    "https://wa.me/" + phone + "?text=" + message;
+
+  document.getElementById("whatsapp").href =
+    "https://wa.me/" + phone + "?text=" + message;
+</script>
+
+</body>
+</html>
